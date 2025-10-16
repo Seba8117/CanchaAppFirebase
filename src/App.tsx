@@ -1,31 +1,38 @@
 import { useState } from "react";
-import { LoginScreen } from "./components/LoginScreen";
-import { HomeScreen } from "./components/HomeScreen";
-import { MatchDetailScreen } from "./components/MatchDetailScreen";
-import { CreateMatchScreen } from "./components/CreateMatchScreen";
-import { SearchScreen } from "./components/SearchScreen";
-import { ProfileScreen } from "./components/ProfileScreen";
-import { ChatScreen } from "./components/ChatScreen";
-import { NotificationsScreen } from "./components/NotificationsScreen";
-import { TournamentsScreen } from "./components/TournamentsScreen";
-import { EditProfileScreen } from "./components/EditProfileScreen";
-import { OwnerDashboard } from "./components/OwnerDashboard";
-import { OwnerProfile } from "./components/OwnerProfile";
-import { OwnerCourtsScreen } from "./components/OwnerCourtsScreen";
-import { EditOwnerProfileScreen } from "./components/EditOwnerProfileScreen";
-import { AddCourtScreen } from "./components/AddCourtScreen";
-import { CreateTournamentScreen } from "./components/CreateTournamentScreen";
-import { TournamentManagementScreen } from "./components/TournamentManagementScreen";
-import { TeamDetailsScreen } from "./components/TeamDetailsScreen";
-import { TournamentDetailScreen } from "./components/TournamentDetailScreen";
-import { MatchPlayersScreen } from "./components/MatchPlayersScreen";
-import { ReportPlayerScreen } from "./components/ReportPlayerScreen";
-import { ReportTeamScreen } from "./components/ReportTeamScreen";
-import { CreateTeamScreen } from "./components/CreateTeamScreen";
-import { MyTeamsScreen } from "./components/MyTeamsScreen";
-import { DeleteTeamScreen } from "./components/DeleteTeamScreen";
-import { Navigation } from "./components/Navigation";
-import { OwnerNavigation } from "./components/OwnerNavigation";
+import {
+  // Auth screens
+  LoginScreen,
+  // Player screens
+  HomeScreen,
+  CreateMatchScreen,
+  SearchScreen,
+  ProfileScreen,
+  EditProfileScreen,
+  MatchDetailScreen,
+  MatchPlayersScreen,
+  ReportPlayerScreen,
+  ReportTeamScreen,
+  CreateTeamScreen,
+  MyTeamsScreen,
+  DeleteTeamScreen,
+  TeamDetailsScreen,
+  // Owner screens
+  OwnerDashboard,
+  OwnerProfile,
+  OwnerCourtsScreen,
+  EditOwnerProfileScreen,
+  AddCourtScreen,
+  CreateTournamentScreen,
+  TournamentManagementScreen,
+  // Shared screens
+  ChatScreen,
+  NotificationsScreen,
+  TournamentsScreen,
+  TournamentDetailScreen,
+  // Navigation components
+  Navigation,
+  OwnerNavigation,
+} from "./components";
 
 export default function App() {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
